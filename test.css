@@ -1,0 +1,59 @@
+body{
+    font-family: cursive;
+}
+
+h1{
+    background-color: #fde68a;
+    color:#92400e;
+    text-align: center;
+}
+
+.menu {
+    background-color: #fed7aa;
+    text-align: center;
+    font-size: large;
+    font-weight: bold;
+}
+
+.menu a {
+    text-decoration: none;
+    color:#7c2d12;
+}
+
+.menu a:hover{
+    color:white;
+    background-color:#7c2d12;
+}
+
+.images{
+    text-align: center;
+    background-color: #fff7ed;
+}
+
+h2 {
+    color:#92400e;
+    font-size: xx-large;
+}
+
+.section{
+    background-color: white;;
+}
+
+.doctor{
+    background-color: white;
+}
+
+.doctor li:hover{
+    background-color: #78350f;
+    color:yellow;
+}
+
+.credentials{
+    background-color: white;
+}
+
+.footer{
+    background-color: #92400e;
+    text-align: center;
+    color:white;
+}
